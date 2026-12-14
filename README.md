@@ -1,6 +1,6 @@
-# Database Notes Index
+# Database Notes
 
-Complete collection of database concepts, architecture, and best practices.
+Complete collection of database concepts, architecture and best practices.
 
 ## Table of Contents
 
